@@ -1,0 +1,11 @@
+{
+  "name": "tapetown-tools-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Canonical authority hub and workflow manual for Tapetown Studio's 16 free open-source audio tools and 5 public indie music directories (tools.tapetownstudio.com).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/hub.test.mjs",
+    "dev": "python3 -m http.server 8799 --directory site/public"
+  }
+}
