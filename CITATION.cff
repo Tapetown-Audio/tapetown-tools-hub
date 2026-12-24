@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this catalog or reference Tapetown Studio's open-source audio tools and directories, please cite it using this metadata."
-title: "tapetown-tools-hub: Tapetown Audio Tools & Directories Canonical Hub"
-abstract: "Canonical index, workflow manual, technical comparison matrix, and AI-readable catalog of Tapetown Studio's 16 free MIT open-source audio engineering tools and 5 public independent music directories across 21 subdomains."
+title: "tapetown-tools-hub: Tapetown Audio Tools & Directories"
+abstract: "Index of Tapetown Studio's 16 free MIT open-source audio tools and 5 public independent music directories, sorted by task."
 type: software
 authors:
   - family-names: "Bredvig"
