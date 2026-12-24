@@ -109,9 +109,9 @@ test("JSON-LD @graph is valid and complete with Organization, Persons, Collectio
 
   const page = graph.find((n) => n["@type"] === "CollectionPage");
   assert.ok(page, "CollectionPage node missing");
-  assert.equal(page["@id"], "https://tools.tapetownstudio.com/#page");
+  assert.equal(page["@id"], "https://tools.tapetownstudio.com/#collection");
   assert.equal(page.datePublished, "2026-12-13");
-  assert.equal(page.dateModified, "2026-12-13");
+  assert.equal(page.dateModified, "2026-12-24");
   assert.equal(page.inLanguage, "en");
   const primaryImageUrl = typeof page.primaryImageOfPage === "string"
     ? page.primaryImageOfPage
@@ -144,6 +144,10 @@ test("JSON-LD @graph is valid and complete with Organization, Persons, Collectio
   const faq = graph.find((n) => n["@type"] === "FAQPage");
   assert.ok(faq, "FAQPage node missing");
   assert.equal(faq.mainEntity.length, 6, "Expected 6 questions in FAQPage JSON-LD");
+  const visible = [...indexHtml.matchAll(/<h3 class="faq-q">([\s\S]*?)<\/h3>/g)].map((m) => m[1]);
+  assert.deepEqual(faq.mainEntity.map((q) => q.name), visible, "FAQPage must match the visible questions");
+  assert.equal(org.logo, "https://tools.tapetownstudio.com/logo.png");
+  assert.ok(fs.existsSync(path.join(publicDir, "logo.png")), "Missing logo.png");
 });
 
 test("OpenGraph, Twitter Card, and canonical meta tags reference og-card.png (1200x630)", () => {
@@ -180,7 +184,7 @@ test("Editorial structure: 7 filter chips, 21 resource cards, 16 matrix rows, 3 
     "All (21)",
     "Tracking &amp; Rooms",
     "Mix Prep",
-    "Mixing &amp; Analog",
+    "Outboard &amp; Patchbay",
     "Mastering &amp; Physical",
     "Credits &amp; Archiving",
     "Directories &amp; MCP"
