@@ -98,7 +98,7 @@ Release and archive:
 - Who wrote what, and who owns the recording? Split Sheet Builder (https://splits.tapetownstudio.com/) adds up the shares and prints a sheet for everyone to sign.
 - How do I write the credits so they turn up everywhere? Release Credits (https://credits.tapetownstudio.com/) formats one set of credits for Bandcamp, YouTube, distributors, press and your website.
 - Will this session still be intact in ten years? Session Bag (https://archive.tapetownstudio.com/) makes a checksum for every file, so you can check the backup later.
-- Which labels and blogs cover our kind of music? Indie Label Directory (https://indielabels.tapetownstudio.com/) has 312 labels in 17 genres. The Music Blogs Directory does the same for the press.
+- Which labels and blogs go for our kind of music? Indie Label Directory (https://indielabels.tapetownstudio.com/) has 312 labels in 17 genres. The Music Blogs Directory does the same for the press.
 
 ## Remote Mixing & Mastering at Tapetown Studio
 
